@@ -108,9 +108,9 @@ ExtendScreen cần hai thành phần chính thức này của Microsoft. Hãy t�
 | Component / Thành phần | Download / Tải về | File name / Tên tệp |
 |---|---|---|
 | Microsoft Visual C++ Redistributable (x64) | [vc_redist.x64.exe](https://aka.ms/vc14/vc_redist.x64.exe) | `vc_redist.x64.exe` |
-| Windows App Runtime installer (x64) | [windowsappruntimeinstall-x64.exe](https://aka.ms/windowsappsdk/2.5/2.5.1/windowsappruntimeinstall-x64.exe) | `windowsappruntimeinstall-x64.exe` |
+| Windows App Runtime installer (x64) | [windowsappruntimeinstall-x64.exe](https://aka.ms/windowsappsdk/2.4/2.4.0/windowsappruntimeinstall-x64.exe) | `windowsappruntimeinstall-x64.exe` |
 
-Windows on ARM64 / Windows chạy ARM64: [vc_redist.arm64.exe](https://aka.ms/vc14/vc_redist.arm64.exe) · [windowsappruntimeinstall-arm64.exe](https://aka.ms/windowsappsdk/2.5/2.5.1/windowsappruntimeinstall-arm64.exe)
+Windows on ARM64 / Windows chạy ARM64: [vc_redist.arm64.exe](https://aka.ms/vc14/vc_redist.arm64.exe) · [windowsappruntimeinstall-arm64.exe](https://aka.ms/windowsappsdk/2.4/2.4.0/windowsappruntimeinstall-arm64.exe)
 
 Official pages / Trang chính thức của Microsoft:
 - [Latest supported Visual C++ Redistributable downloads](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist)
@@ -148,7 +148,7 @@ Cần Windows App Runtime phiên bản 2.4 trở lên. Giữ nguyên tên tệp 
 - Windows quyết định cách xử lý nội dung được bảo vệ, hộp thoại UAC và secure desktop; ExtendScreen không vượt qua bất kỳ quyền hay cơ chế bảo vệ nào của Windows.
 - ExtendScreen is under active development. Please report problems on the [Issues](https://github.com/onvodo/ExtendScreen/issues) page.
 - ExtendScreen đang được phát triển tích cực. Vui lòng báo lỗi tại trang [Issues](https://github.com/onvodo/ExtendScreen/issues).
-
+ 
 ## License - Giấy phép
 
 ExtendScreen is released under a **Non-Commercial (NC) license**. © Copyright StanleyStudio.
