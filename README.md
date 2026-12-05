@@ -21,7 +21,6 @@
 ---
 
 ## What is ExtendScreen?
-## ExtendScreen là gì?
 
 ExtendScreen is a small native Windows app for presentations, lessons, live demos and second-screen work.
 It does **not** copy your whole desktop. You register the applications you want to show (Word, Excel, PowerPoint,
@@ -43,8 +42,7 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
   <img src="assets/application/finalx800.jpg" alt="ExtendScreen in use: the app window on the Main Screen and the same content fullscreen on the Extend Display" width="720">
 </p>
 
-## Features
-## Tính năng
+## Features - Tính năng
 
 **Show only what you choose**
 **Chỉ hiển thị những gì bạn chọn**
@@ -57,8 +55,8 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - The Extend Display never shows your desktop, wallpaper, taskbar or windows of applications you did not register.
 - Extend Display không bao giờ hiển thị màn hình nền, hình nền, thanh taskbar hay cửa sổ của ứng dụng bạn chưa đăng ký.
 
-**Fullscreen on the Extend Display, read only**
-**Toàn màn hình trên Extend Display, chỉ xem**
+**Fullscreen on the Extend Display, read only - Toàn màn hình trên Extend Display, chỉ xem**
+
 - Each Extend Display shows the chosen window fullscreen, with no title bar and no controls.
 - Mỗi Extend Display hiển thị cửa sổ đã chọn ở chế độ toàn màn hình, không có thanh tiêu đề và không có nút điều khiển.
 - The output is a mirror only. Mouse and keyboard on the Extend Display are never sent to your applications.
@@ -72,8 +70,8 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - A PowerPoint Slide Show window is picked up automatically as soon as it starts.
 - Cửa sổ PowerPoint Slide Show được nhận tự động ngay khi nó bắt đầu.
 
-**Your Main Screen stays yours**
-**Main Screen vẫn là của bạn**
+**Your Main Screen stays yours - Main Screen vẫn là của bạn**
+
 - Keep using the original applications: clicks, right-click menus, drag and drop, selection, scrolling, clipboard and shortcuts all work as usual.
 - Tiếp tục dùng các ứng dụng gốc: nhấp chuột, menu chuột phải, kéo thả, chọn văn bản, cuộn, clipboard và phím tắt đều hoạt động như bình thường.
 - A yellow frame keeps maximized and fullscreen windows inside a fixed Frame Size, so the Extend Display shows
@@ -83,15 +81,15 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - ExtendScreen never changes your Windows display mode, resolution or refresh rate.
 - ExtendScreen không bao giờ thay đổi chế độ hiển thị, độ phân giải hay tần số quét của Windows.
 
-**Safe with display changes**
-**An toàn khi thay đổi màn hình**
+**Safe with display changes - An toàn khi thay đổi màn hình**
+
 - Play works only while Windows is in **Extend** mode. If you switch to Duplicate or a single screen, the running output stops at once.
 - Play chỉ hoạt động khi Windows ở chế độ **Extend**. Nếu bạn chuyển sang Duplicate hoặc một màn hình duy nhất, đầu ra đang chạy sẽ dừng ngay.
 - Stop and Exit leave nothing running; windows that were framed return to their original state.
 - Stop và Exit không để lại tiến trình nào chạy ngầm; các cửa sổ đã bị đóng khung được trả về trạng thái ban đầu.
 
-**Light and portable**
-**Nhẹ và di động**
+**Light and portable - Nhẹ và di động**
+
 - One portable `ExtendScreen.exe`, English interface, no installer and no language folders.
 - Một tệp `ExtendScreen.exe` chạy trực tiếp, giao diện tiếng Anh, không cần trình cài đặt và không có thư mục ngôn ngữ.
 - Small memory footprint when idle (about 7 MB working set measured after start-up in our tests).
@@ -122,8 +120,7 @@ Version 2.4 or newer of the Windows App Runtime is required. Keep the file names
 
 Cần Windows App Runtime phiên bản 2.4 trở lên. Giữ nguyên tên tệp như bảng trên.
 
-## Quick start
-## Bắt đầu nhanh
+## Quick start - Bắt đầu nhanh
 
 1. Download `ExtendScreen.exe` from the [latest release](https://github.com/onvodo/ExtendScreen/releases/latest) and run it.
    Place the two Microsoft installers above next to it first.
@@ -136,8 +133,7 @@ Cần Windows App Runtime phiên bản 2.4 trở lên. Giữ nguyên tên tệp 
 4. Press **Play** on the tab of your Extend Display. Press **Stop** when you are done.
    Nhấn **Play** trên tab của Extend Display. Nhấn **Stop** khi bạn xong.
 
-## Requirements
-## Yêu cầu
+## Requirements - Yêu cầu
 
 - Windows 11 (Windows 10 is not tested yet).
 - Windows 11 (Windows 10 chưa được kiểm thử).
@@ -146,19 +142,14 @@ Cần Windows App Runtime phiên bản 2.4 trở lên. Giữ nguyên tên tệp 
 - The two Microsoft components listed in [Required Microsoft components](#required-microsoft-components--thành-phần-microsoft-bắt-buộc).
 - Hai thành phần Microsoft nêu trong mục [Thành phần Microsoft bắt buộc](#required-microsoft-components--thành-phần-microsoft-bắt-buộc).
 
-## Notes
-## Ghi chú
+## Notes - Ghi chú
 
 - Windows decides what happens with protected content, UAC prompts and the secure desktop; ExtendScreen does not bypass any Windows permission or protection.
 - Windows quyết định cách xử lý nội dung được bảo vệ, hộp thoại UAC và secure desktop; ExtendScreen không vượt qua bất kỳ quyền hay cơ chế bảo vệ nào của Windows.
 - ExtendScreen is under active development. Please report problems on the [Issues](https://github.com/onvodo/ExtendScreen/issues) page.
 - ExtendScreen đang được phát triển tích cực. Vui lòng báo lỗi tại trang [Issues](https://github.com/onvodo/ExtendScreen/issues).
 
-## License
-## Giấy phép
+## License - Giấy phép
 
 ExtendScreen is released under a **Non-Commercial (NC) license**. © Copyright StanleyStudio.
-Developed by StanleyStudio.
-
 ExtendScreen được phát hành theo **giấy phép Phi thương mại (NC)**. © Bản quyền StanleyStudio.
-Phát triển bởi StanleyStudio.
