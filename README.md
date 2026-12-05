@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="ExtendScreen" width="320">
+  <img src="assets/application/logo.png" alt="ExtendScreen" width="320">
 </p>
 
 <h3 align="center">Show only the windows you choose on your extended displays.<br>Keep working on your main screen.</h3>
