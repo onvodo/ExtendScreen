@@ -61,12 +61,6 @@ display unless you registered that application.
 - On first start the app checks the runtimes it needs and sets them up when they are missing.
 - Dark theme, icon-only toolbar with tooltips, system-friendly window behavior.
 
-**Updates from GitHub**
-- ExtendScreen checks the latest **stable** GitHub release once per day and asks `Update to vX.Y.Z?` with **Yes** or **No**. No means it will not ask again that day.
-- You can also click **Check Update** in *About Us* at any time.
-- The download is verified with a SHA-256 checksum, then the portable exe replaces itself and restarts. Your settings are kept.
-- The only network request the app makes is this update check to `github.com`. No screen content or window information is ever sent.
-
 ## Quick start
 
 1. Download `ExtendScreen.exe` from the [latest release](https://github.com/onvodo/ExtendScreen/releases/latest) and run it.
