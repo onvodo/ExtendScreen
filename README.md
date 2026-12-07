@@ -20,11 +20,11 @@
 
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; Windows 11 &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code>
+  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code>
 </p>
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Tải phiên bản mới nhất</b></a>
-  &nbsp;·&nbsp; Windows 11 &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt
+  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt
 </p>
 
 <p align="center">
@@ -148,8 +148,8 @@ Cần Windows App Runtime phiên bản 2.4 trở lên. Bản ExtendScreen trên 
 
 ## Requirements - Yêu cầu
 
-- Windows 11 (Windows 10 is not tested yet).
-- Windows 11 (Windows 10 chưa được kiểm thử).
+- Windows 11, and Windows 10 since **v0.1.4**. On Windows 10 the app now starts and runs (the start-up error that required Windows 11 is fixed); showing the Extend Display output on Windows 10 is still being verified on real hardware.
+- Windows 11, và Windows 10 từ **v0.1.4**. Trên Windows 10 ứng dụng đã khởi động và chạy được (lỗi khởi động yêu cầu Windows 11 đã được sửa); việc xuất hình ra Extend Display trên Windows 10 vẫn đang được kiểm chứng trên phần cứng thật.
 - At least one extended display. Without one the app still lets you manage your Application IDs, but Play is not offered.
 - Ít nhất một màn hình mở rộng. Nếu không có, ứng dụng vẫn cho phép quản lý Application ID nhưng không có nút Play.
 - The two Microsoft components listed in [Required Microsoft components](#required-microsoft-components--thành-phần-microsoft-bắt-buộc).
