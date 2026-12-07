@@ -6,6 +6,19 @@
 <h3 align="center">Chỉ hiển thị những cửa sổ bạn chọn trên màn hình mở rộng.<br>Vẫn làm việc bình thường trên màn hình chính.</h3>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9MZ4WQ45WVJ8?mode=direct">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20light.svg">
+      <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200">
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9MZ4WQ45WVJ8?hl=en-us&gl=US&ocid=pdpshare"><b>Get ExtendScreen on the Microsoft Store</b></a>
+  &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9MZ4WQ45WVJ8?hl=en-us&gl=US&ocid=pdpshare"><b>Tải ExtendScreen trên Microsoft Store</b></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp; Windows 11 &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code>
 </p>
@@ -94,16 +107,16 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - Một tệp `ExtendScreen.exe` chạy trực tiếp, giao diện tiếng Anh, không cần trình cài đặt và không có thư mục ngôn ngữ.
 - Small memory footprint when idle (about 7 MB working set measured after start-up in our tests).
 - Chiếm rất ít bộ nhớ khi nhàn rỗi (khoảng 7 MB working set, đo sau khi khởi động trong các lần thử của chúng tôi).
-- Needs two official Microsoft components (see [Required Microsoft components](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). On start, the app checks them and installs any that are missing from the installers placed next to `ExtendScreen.exe`.
-- Cần hai thành phần chính thức của Microsoft (xem [Thành phần Microsoft bắt buộc](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). Khi khởi động, ứng dụng kiểm tra và cài những thành phần còn thiếu từ các trình cài đặt đặt cạnh `ExtendScreen.exe`.
+- Needs two official Microsoft components (see [Required Microsoft components](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). On start, the app only checks them; if one is missing it says which one and where to download it. It never installs anything and never asks for Administrator.
+- Cần hai thành phần chính thức của Microsoft (xem [Thành phần Microsoft bắt buộc](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). Khi khởi động, ứng dụng chỉ kiểm tra; nếu thiếu, ứng dụng cho biết thành phần nào còn thiếu và tải ở đâu. Ứng dụng không tự cài đặt và không yêu cầu quyền Administrator.
 - Dark theme, icon-only toolbar with tooltips, system-friendly window behavior.
 - Giao diện tối, thanh công cụ chỉ có biểu tượng kèm tooltip, hành vi cửa sổ thân thiện với hệ thống.
 
 ## Required Microsoft components / Thành phần Microsoft bắt buộc
 
-ExtendScreen needs these two official Microsoft components. Download them once from Microsoft and place both files in the **same folder as `ExtendScreen.exe`**. They are installed automatically on first start if Windows does not have them yet.
+ExtendScreen needs these two official Microsoft components. If Windows does not have them yet, ExtendScreen shows which one is missing and the download link, then closes. Download and run the installer yourself, then start ExtendScreen again. ExtendScreen does not install them for you.
 
-ExtendScreen cần hai thành phần chính thức này của Microsoft. Hãy tải về một lần từ Microsoft và đặt cả hai tệp **cùng thư mục với `ExtendScreen.exe`**. Chúng sẽ được cài tự động ở lần chạy đầu tiên nếu Windows chưa có.
+ExtendScreen cần hai thành phần chính thức này của Microsoft. Nếu Windows chưa có, ExtendScreen cho biết thành phần nào còn thiếu kèm liên kết tải rồi đóng lại. Hãy tự tải và chạy trình cài đặt, sau đó mở lại ExtendScreen. ExtendScreen không tự cài các thành phần này.
 
 | Component / Thành phần | Download / Tải về | File name / Tên tệp |
 |---|---|---|
@@ -116,16 +129,16 @@ Official pages / Trang chính thức của Microsoft:
 - [Latest supported Visual C++ Redistributable downloads](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist)
 - [Windows App SDK downloads](https://learn.microsoft.com/windows/apps/windows-app-sdk/downloads)
 
-Version 2.4 or newer of the Windows App Runtime is required. Keep the file names exactly as listed above.
+Version 2.4 or newer of the Windows App Runtime is required. The Microsoft Store version of ExtendScreen declares the Windows App Runtime as a package dependency, so Windows handles it for you there.
 
-Cần Windows App Runtime phiên bản 2.4 trở lên. Giữ nguyên tên tệp như bảng trên.
+Cần Windows App Runtime phiên bản 2.4 trở lên. Bản ExtendScreen trên Microsoft Store khai báo Windows App Runtime là gói phụ thuộc nên Windows tự xử lý.
 
 ## Quick start - Bắt đầu nhanh
 
 1. Download `ExtendScreen.exe` from the [latest release](https://github.com/onvodo/ExtendScreen/releases/latest) and run it.
-   Place the two Microsoft installers above next to it first.
+   If the splash reports a missing Microsoft component, install it from the table above and run ExtendScreen again.
    Tải `ExtendScreen.exe` từ [bản phát hành mới nhất](https://github.com/onvodo/ExtendScreen/releases/latest) và chạy.
-   Hãy đặt hai trình cài đặt của Microsoft ở trên cạnh tệp này trước.
+   Nếu màn hình khởi động báo thiếu thành phần Microsoft, hãy cài từ bảng ở trên rồi chạy lại ExtendScreen.
 2. In Windows, set your displays to **Extend** (Win + P, then *Extend*).
    Trong Windows, đặt màn hình sang chế độ **Extend** (Win + P, rồi chọn *Extend*).
 3. Click **Browse Application ID** and pick an application, or drag its shortcut into the window.
