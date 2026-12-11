@@ -20,11 +20,11 @@
 
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code>
+  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code> &nbsp;·&nbsp; <b>v0.1.5: new Viewer</b>
 </p>
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Tải phiên bản mới nhất</b></a>
-  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt
+  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt &nbsp;·&nbsp; <b>v0.1.5: Viewer mới</b>
 </p>
 
 <p align="center">
@@ -72,8 +72,8 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 
 - Each Extend Display shows the chosen window fullscreen, with no title bar and no controls.
 - Mỗi Extend Display hiển thị cửa sổ đã chọn ở chế độ toàn màn hình, không có thanh tiêu đề và không có nút điều khiển.
-- The output is a mirror only. Mouse and keyboard on the Extend Display are never sent to your applications.
-- Đầu ra chỉ là bản phản chiếu. Chuột và bàn phím trên Extend Display không bao giờ được chuyển tới ứng dụng của bạn.
+- The output is a mirror only. Mouse and keyboard on the Extend Display are never sent to your applications. (With the optional [Viewer](#viewer-new-in-v015---viewer-mới-từ-v015) you control the window from the Viewer on your Main Screen; the Extend Display itself still takes no input.)
+- Đầu ra chỉ là bản phản chiếu. Chuột và bàn phím trên Extend Display không bao giờ được chuyển tới ứng dụng của bạn. (Với [Viewer](#viewer-new-in-v015---viewer-mới-từ-v015) tùy chọn, bạn điều khiển cửa sổ từ Viewer trên Main Screen; bản thân Extend Display vẫn không nhận thao tác nhập.)
 - The output follows the document you are working on: move the pointer from Word to Excel and the Extend
   Display follows. Dialogs and popups of the application come along.
 - Đầu ra theo sát tài liệu bạn đang làm: di chuyển con trỏ từ Word sang Excel và Extend
@@ -111,6 +111,60 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - Cần hai thành phần chính thức của Microsoft (xem [Thành phần Microsoft bắt buộc](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). Khi khởi động, ứng dụng chỉ kiểm tra; nếu thiếu, ứng dụng cho biết thành phần nào còn thiếu và tải ở đâu. Ứng dụng không tự cài đặt và không yêu cầu quyền Administrator.
 - Dark theme, icon-only toolbar with tooltips, system-friendly window behavior.
 - Giao diện tối, thanh công cụ chỉ có biểu tượng kèm tooltip, hành vi cửa sổ thân thiện với hệ thống.
+
+## Viewer (new in v0.1.5) - Viewer (mới từ v0.1.5)
+
+The **Viewer** is a control window on your Main Screen. The window you choose appears on the Extend Display, and the Viewer shows it live on Main so you can click, scroll and type in it from there, zoom into details, and put it in full screen, while the Extend Display only shows the result and takes no input. The Viewer is **on by default from v0.1.5** and can be switched off in Settings.
+
+**Viewer** là cửa sổ điều khiển trên Main Screen. Cửa sổ bạn chọn xuất hiện trên Extend Display, còn Viewer hiển thị trực tiếp cửa sổ đó trên Main để bạn nhấp chuột, cuộn và gõ phím ngay tại đó, phóng to chi tiết và đưa nó sang toàn màn hình, trong khi Extend Display chỉ hiển thị kết quả và không nhận thao tác nhập. Viewer **được bật mặc định từ v0.1.5** và có thể tắt trong Settings.
+
+### Settings menu: Viewer and Auto Full Screen - Menu Settings: Viewer và Auto Full Screen
+
+<p align="center">
+  <img src="assets/application/4.menu-viewer.jpg" alt="Settings menu with the Viewer switch and Auto Full Screen" width="560">
+</p>
+
+- **Viewer**: switches the Viewer on or off. The change applies from the next **Play**. With the Viewer off, ExtendScreen works as in v0.1.4.
+- **Viewer**: bật hoặc tắt Viewer. Thay đổi có hiệu lực từ lần **Play** tiếp theo. Khi tắt Viewer, ExtendScreen hoạt động như v0.1.4.
+- **Auto Full Screen**: appears only while the Viewer is on (off by default). When a window has been shown in the Viewer for a moment, ExtendScreen presses that application's own full screen control **once**: `F11` for Chrome, Edge and other browsers and PDF viewers that use it (after the page has loaded), Read Mode in Word, Slide Show (`F5`) in PowerPoint, `Ctrl+L` in Acrobat / Reader. If you leave full screen yourself it is not pressed again for that window. The **Full Screen** button at the right end of the strip does the same by hand.
+- **Auto Full Screen**: chỉ hiện khi Viewer đang bật (mặc định tắt). Khi một cửa sổ đã được hiển thị trong Viewer một lúc, ExtendScreen bấm phím toàn màn hình của chính ứng dụng đó **một lần**: `F11` cho Chrome, Edge và các trình duyệt, trình xem PDF dùng phím này (sau khi trang đã tải xong), Read Mode trong Word, Slide Show (`F5`) trong PowerPoint, `Ctrl+L` trong Acrobat / Reader. Nếu bạn tự thoát toàn màn hình thì nó không bị bấm lại cho cửa sổ đó. Nút **Full Screen** ở đầu bên phải của thanh tab làm điều tương tự bằng tay.
+
+### Tabs: manage what you present - Tab: quản lý những gì bạn trình chiếu
+
+<p align="center">
+  <img src="assets/application/5.viewercontrol.jpg" alt="Viewer control strip: tabs, zoom controls and the Full Screen button" width="720">
+</p>
+
+- Every open window (every file, document or page) of your registered applications gets its **own tab**, also windows that are minimized. (If there are very many windows, only the first ones get a tab automatically; add the rest with **+**.) Click a tab to show that window; `Ctrl+Alt+PageDown` / `Ctrl+Alt+PageUp` go to the next / previous tab.
+- Mỗi cửa sổ đang mở (mỗi tệp, tài liệu hoặc trang) của các ứng dụng đã đăng ký có **tab riêng**, kể cả cửa sổ đang thu nhỏ. (Nếu có rất nhiều cửa sổ, chỉ những cửa sổ đầu tiên được tạo tab tự động; thêm phần còn lại bằng **+**.) Nhấp một tab để hiển thị cửa sổ đó; `Ctrl+Alt+PageDown` / `Ctrl+Alt+PageUp` chuyển tới tab kế tiếp / trước đó.
+- **Leave out what you do not want to present**: click the **x** on a tab (or middle-click the tab) to remove that window from the Viewer. The window is **not closed**; it goes back to your Main Screen and is not shown on the Extend Display. Press **+** to add a window back.
+- **Loại trừ những gì bạn không muốn trình chiếu**: nhấp **x** trên tab (hoặc nhấp chuột giữa vào tab) để bỏ cửa sổ đó khỏi Viewer. Cửa sổ **không bị đóng**; nó trở về Main Screen và không hiển thị trên Extend Display. Nhấn **+** để thêm lại một cửa sổ.
+- **Fully independent**: you decide per window what the audience sees. Windows you removed stay private on your Main Screen, and the Extend Display shows only the tab you picked, whatever else is open on your computer.
+- **Độc lập hoàn toàn**: bạn quyết định từng cửa sổ cho khán giả xem. Các cửa sổ đã bỏ khỏi tab vẫn riêng tư trên Main Screen, và Extend Display chỉ hiển thị tab bạn chọn, bất kể máy tính đang mở những gì khác.
+
+### Zoom and keyboard shortcuts - Phóng to và phím tắt
+
+Use the **-**, **100%**, **+** controls on the strip (100 % to 300 %, steps of 25 %). While you are zoomed in (above 100 %), four arrow buttons jump the view to the **Top**, **Left**, **Right** or **Bottom** edge.
+
+Dùng các nút **-**, **100%**, **+** trên thanh tab (100 % đến 300 %, mỗi bước 25 %). Khi đang phóng to (trên 100 %), bốn nút mũi tên đưa khung nhìn tới cạnh **trên (Top)**, **trái (Left)**, **phải (Right)** hoặc **dưới (Bottom)**.
+
+| Shortcut / Phím tắt | Action / Tác dụng |
+|---|---|
+| `Ctrl+Alt` + `=` / `Ctrl+Alt` + `-` | Zoom in / zoom out - Phóng to / thu nhỏ |
+| `Ctrl+Alt` + `0` | Back to 100 % - Về 100 % |
+| Arrow keys - Phím mũi tên | While zoomed in and the pointer is inside the Viewer: move the zoomed view - Khi đang phóng to và con trỏ nằm trong Viewer: dịch chuyển khung nhìn |
+| `Shift` + arrow keys - `Shift` + phím mũi tên | Jump to the Top / Bottom / Left / Right edge - Nhảy tới cạnh trên / dưới / trái / phải |
+| `Ctrl+Alt` + arrow keys - `Ctrl+Alt` + phím mũi tên | Move the zoomed view by a step - Dịch khung nhìn từng bước |
+| `Ctrl+Alt+Shift` + arrow keys - `Ctrl+Alt+Shift` + phím mũi tên | Jump to the Top / Bottom / Left / Right edge - Nhảy tới cạnh trên / dưới / trái / phải |
+| `Ctrl+Alt` + middle-button drag - kéo chuột giữa | Drag the zoomed view with a move icon - Kéo khung nhìn với biểu tượng di chuyển |
+| `Ctrl+Alt+PageDown` / `Ctrl+Alt+PageUp` | Next / previous tab - Tab kế tiếp / trước đó |
+| `Ctrl+Alt+M` | Full screen on or off - Bật hoặc tắt toàn màn hình |
+| `Ctrl+Alt+F12` | Release the pointer - Thả con trỏ khỏi Viewer |
+| `Ctrl+Alt+F11` | End the Viewer - Kết thúc Viewer |
+
+Move the pointer onto the Viewer to take control and move out of it to leave. Another program that already uses one of these key combinations keeps it; ExtendScreen then records a warning and that shortcut does not work.
+
+Di chuyển con trỏ vào Viewer để điều khiển và di chuyển ra ngoài để rời đi. Nếu một chương trình khác đã dùng một tổ hợp phím ở trên thì chương trình đó giữ tổ hợp phím, ExtendScreen ghi một cảnh báo và phím tắt đó không hoạt động.
 
 ## Required Microsoft components / Thành phần Microsoft bắt buộc
 
