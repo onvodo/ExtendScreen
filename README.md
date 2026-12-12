@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/application/7.animations-recall.png" alt="ExtendScreen Settings: Tab slide animation and Recall windows" width="720">
+  <img src="assets/application/7.animations-recall.png" alt="ExtendScreen Settings: Tab slide animation and Recall windows" width="444">
 </p>
 
 <p align="center">
