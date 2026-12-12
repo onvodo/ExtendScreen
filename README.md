@@ -20,11 +20,15 @@
 
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code> &nbsp;·&nbsp; <b>v0.1.5: new Viewer</b>
+  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code> &nbsp;·&nbsp; <b>v0.1.5: new Viewer</b> &nbsp;·&nbsp; <b>v0.1.6: Tab slide animation and Recall windows</b>
 </p>
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Tải phiên bản mới nhất</b></a>
-  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt &nbsp;·&nbsp; <b>v0.1.5: Viewer mới</b>
+  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt &nbsp;·&nbsp; <b>v0.1.5: Viewer mới</b> &nbsp;·&nbsp; <b>v0.1.6: Tab slide animation và Recall windows</b>
+</p>
+
+<p align="center">
+  <img src="assets/application/7.animations-recall.png" alt="ExtendScreen Settings: Tab slide animation and Recall windows" width="720">
 </p>
 
 <p align="center">
@@ -111,6 +115,15 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 - Cần hai thành phần chính thức của Microsoft (xem [Thành phần Microsoft bắt buộc](#required-microsoft-components--thành-phần-microsoft-bắt-buộc)). Khi khởi động, ứng dụng chỉ kiểm tra; nếu thiếu, ứng dụng cho biết thành phần nào còn thiếu và tải ở đâu. Ứng dụng không tự cài đặt và không yêu cầu quyền Administrator.
 - Dark theme, icon-only toolbar with tooltips, system-friendly window behavior.
 - Giao diện tối, thanh công cụ chỉ có biểu tượng kèm tooltip, hành vi cửa sổ thân thiện với hệ thống.
+
+## What's new in v0.1.6 - Mới từ v0.1.6
+
+- **Tab slide animation** (Settings, only while the Viewer is on, off by default): when you switch tabs, the Extend Display slides from the old window to the new one (about 0.4 s). Only the two windows you chose are shown, on a black background, never your desktop or taskbar. If anything looks uncertain, ExtendScreen simply switches instantly.
+- **Tab slide animation** (Settings, chỉ khi Viewer đang bật, mặc định tắt): khi chuyển tab, Extend Display trượt từ cửa sổ cũ sang cửa sổ mới (khoảng 0,4 giây). Chỉ hai cửa sổ bạn đã chọn được hiển thị, trên nền đen, không bao giờ lộ màn hình nền hay taskbar. Nếu có điều gì không chắc chắn, ExtendScreen chuyển tức thời.
+- **Recall windows to the Main Screen** (Settings, on by default): windows of your registered applications that Windows left on the Extend Display come back to the Main Screen when ExtendScreen starts, when the Extend display is unplugged or plugged in again, and before **Play**. You can switch it off in Settings.
+- **Recall windows to the Main Screen** (Settings, mặc định bật): các cửa sổ của ứng dụng đã đăng ký mà Windows để lại trên Extend Display sẽ quay về Main Screen khi ExtendScreen khởi động, khi màn hình Extend bị rút ra hoặc cắm lại, và trước khi nhấn **Play**. Bạn có thể tắt trong Settings.
+- **One window at a time on the Extend Display**: only the tab you pick stands on the Extend Display; the other windows stay on your Main Screen.
+- **Mỗi lần một cửa sổ trên Extend Display**: chỉ tab bạn chọn nằm trên Extend Display; các cửa sổ khác ở lại Main Screen.
 
 ## Viewer (new in v0.1.5) - Viewer (mới từ v0.1.5)
 
