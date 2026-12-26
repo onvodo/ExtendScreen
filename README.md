@@ -13,6 +13,24 @@
     </picture>
   </a>
 </p>
+
+<p align="center">
+  <img src="assets/application/buymecoffee.png" alt="Buy me a coffee" width="200">
+  <br>
+  <sub>If ExtendScreen helps you, scan a code to support it · Nếu ExtendScreen hữu ích với bạn, hãy quét mã để ủng hộ</sub>
+</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="assets/application/paypalx256.png" alt="PayPal QR code" width="160"><br>
+      <b>PayPal</b>
+    </td>
+    <td align="center">
+      <img src="assets/application/vcbx256.jpg" alt="Vietcombank (VCB) QR code" width="160"><br>
+      <b>Vietcombank (VCB)</b>
+    </td>
+  </tr>
+</table>
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9MZ4WQ45WVJ8?hl=en-us&gl=US&ocid=pdpshare"><b>Get ExtendScreen on the Microsoft Store</b></a>
   &nbsp;·&nbsp; <a href="https://apps.microsoft.com/detail/9MZ4WQ45WVJ8?hl=en-us&gl=US&ocid=pdpshare"><b>Tải ExtendScreen trên Microsoft Store</b></a>
