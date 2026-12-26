@@ -20,15 +20,15 @@
 
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; Windows 11 and Windows 10 (new in v0.1.4) &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code> &nbsp;·&nbsp; <b>v0.1.5: new Viewer</b> &nbsp;·&nbsp; <b>v0.1.6: Tab slide animation and Recall windows</b>
+  &nbsp;·&nbsp; Windows 11 and Windows 10 &nbsp;·&nbsp; one portable <code>ExtendScreen.exe</code> &nbsp;·&nbsp; <b>New in v0.1.7: Live Annotation and Save Full Page</b>
 </p>
 <p align="center">
   <a href="https://github.com/onvodo/ExtendScreen/releases/latest"><b>Tải phiên bản mới nhất</b></a>
-  &nbsp;·&nbsp; Windows 11 và Windows 10 (mới từ v0.1.4) &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt &nbsp;·&nbsp; <b>v0.1.5: Viewer mới</b> &nbsp;·&nbsp; <b>v0.1.6: Tab slide animation và Recall windows</b>
+  &nbsp;·&nbsp; Windows 11 và Windows 10 &nbsp;·&nbsp; một tệp <code>ExtendScreen.exe</code> chạy trực tiếp, không cần cài đặt &nbsp;·&nbsp; <b>Mới ở v0.1.7: Chú thích trực tiếp và Lưu toàn trang</b>
 </p>
 
 <p align="center">
-  <img src="assets/application/7.animations-recall.png" alt="ExtendScreen Settings: Tab slide animation and Recall windows" width="444">
+  
 </p>
 
 <p align="center">
@@ -58,6 +58,50 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 <p align="center">
   <img src="assets/application/finalx800.jpg" alt="ExtendScreen in use: the app window on the Main Screen and the same content fullscreen on the Extend Display" width="720">
 </p>
+
+## ✨ New in v0.1.7 - Mới ở v0.1.7
+
+### Live Annotation - Chú thích trực tiếp
+
+Write on your document while you present. Your audience sees the notes on the Extend Display, and your original files are **not changed**.
+
+Viết trực tiếp lên tài liệu khi đang trình bày. Người xem thấy ghi chú trên Extend Display, còn tệp gốc của bạn **không bị thay đổi**.
+
+<p align="center">
+  <img src="assets/application/8.whiteboard.png" alt="Annotation toolbar in the ExtendScreen Viewer" width="720">
+</p>
+
+- **Pen, Highlighter and Eraser**, in Red, Gold, Blue, Green or White, with Thin, Medium or Thick lines.
+- **Bút, bút tô sáng và tẩy**, màu Đỏ, Vàng gold, Xanh dương, Xanh lá hoặc Trắng, nét mảnh, vừa hoặc đậm.
+- **Shapes**: Line, Arrow, Rectangle and Ellipse. **Undo**, **Redo** and **Clear** are always at hand.
+- **Hình khối**: đường thẳng, mũi tên, hình chữ nhật và elip. Luôn có **Undo**, **Redo** và **Clear**.
+- **Movable toolbar**: drag it anywhere, or dock it at the Top, Left, Bottom or Right.
+- **Thanh công cụ di chuyển được**: kéo tới bất kỳ đâu, hoặc neo ở cạnh trên, trái, dưới hoặc phải.
+- **Every tab keeps its own notes**, and they move with the page as you scroll. Press `Space` to switch back to Interact and control the application again.
+- **Mỗi tab giữ ghi chú riêng**, ghi chú di chuyển theo trang khi bạn cuộn. Nhấn `Space` để quay về Interact và điều khiển ứng dụng.
+- Notes are kept only while **playing**. **Stop** or **Exit** removes them, so save first if you want to keep them.
+- Ghi chú chỉ được giữ trong lúc đang **Play**. **Stop** hoặc **Exit** sẽ xóa chúng, hãy lưu trước nếu muốn giữ lại.
+
+### Save Full Page - Lưu toàn trang
+
+Keep everything you wrote as **one long image**, with the notes in place.
+
+Lưu toàn bộ nội dung bạn đã viết thành **một ảnh dài**, ghi chú giữ đúng vị trí.
+
+<p align="center">
+  <img src="assets/application/9.fullpage.png" alt="Example of a Save Full Page result: one long image with annotations" width="480">
+</p>
+
+- **Save full page**: ExtendScreen turns or scrolls the pages for you and stitches the annotated content into one image.
+- **Save full page**: ExtendScreen tự lật hoặc cuộn trang và ghép nội dung có chú thích thành một ảnh.
+- **Save 1 page**: saves only the view you see.
+- **Save 1 page**: chỉ lưu khung nhìn đang hiển thị.
+
+| Works with / Hỗ trợ | |
+|---|---|
+| Microsoft Word, Excel, PowerPoint | Office 2019 and Office 2024 |
+| Google Chrome | Web pages / Trang web |
+| Microsoft Edge | PDF files / Tệp PDF |
 
 ## Features - Tính năng
 
@@ -118,6 +162,10 @@ màn hình còn lại nếu bạn chưa đăng ký ứng dụng đó.
 
 ## What's new in v0.1.6 - Mới từ v0.1.6
 
+<p align="center">
+  <img src="assets/application/7.animations-recall.png" alt="ExtendScreen Settings: Tab slide animation and Recall windows" width="444">
+</p>
+
 - **Tab slide animation** (Settings, only while the Viewer is on, off by default): when you switch tabs, the Extend Display slides from the old window to the new one (about 0.4 s). Only the two windows you chose are shown, on a black background, never your desktop or taskbar. If anything looks uncertain, ExtendScreen simply switches instantly.
 - **Tab slide animation** (Settings, chỉ khi Viewer đang bật, mặc định tắt): khi chuyển tab, Extend Display trượt từ cửa sổ cũ sang cửa sổ mới (khoảng 0,4 giây). Chỉ hai cửa sổ bạn đã chọn được hiển thị, trên nền đen, không bao giờ lộ màn hình nền hay taskbar. Nếu có điều gì không chắc chắn, ExtendScreen chuyển tức thời.
 - **Recall windows to the Main Screen** (Settings, on by default): windows of your registered applications that Windows left on the Extend Display come back to the Main Screen when ExtendScreen starts, when the Extend display is unplugged or plugged in again, and before **Play**. You can switch it off in Settings.
@@ -163,6 +211,9 @@ Dùng các nút **-**, **100%**, **+** trên thanh tab (100 % đến 300 %, mỗ
 
 | Shortcut / Phím tắt | Action / Tác dụng |
 |---|---|
+| `Space` (a drawing tool is on, pointer over the Viewer) - (đang bật công cụ vẽ, con trỏ trên Viewer) | Back to Interact (ON) - Chuyển nhanh về Interact (ON) |
+| Hold `Space` + drag with the left button - Giữ `Space` + kéo chuột trái | Only above 100 %: the pointer becomes the move icon and drags the zoomed view freely - Chỉ khi phóng to trên 100 %: con trỏ thành biểu tượng di chuyển, kéo khung nhìn tự do |
+| **Tap `Space` once** (under 0.35 s), then drag with one finger - **Gõ nhanh `Space` một lần** (dưới 0,35 giây), rồi kéo 1 ngón | Only above 100 %: locks the move hand, no key held; tap `Space` again to release (see below) - Chỉ khi phóng to trên 100 %: khoá bàn tay di chuyển, không phải giữ phím; gõ `Space` lần nữa để tắt (xem bên dưới) |
 | `Ctrl+Alt` + `=` / `Ctrl+Alt` + `-` | Zoom in / zoom out - Phóng to / thu nhỏ |
 | `Ctrl+Alt` + `0` | Back to 100 % - Về 100 % |
 | Arrow keys - Phím mũi tên | While zoomed in and the pointer is inside the Viewer: move the zoomed view - Khi đang phóng to và con trỏ nằm trong Viewer: dịch chuyển khung nhìn |
@@ -178,6 +229,19 @@ Dùng các nút **-**, **100%**, **+** trên thanh tab (100 % đến 300 %, mỗ
 Move the pointer onto the Viewer to take control and move out of it to leave. Another program that already uses one of these key combinations keeps it; ExtendScreen then records a warning and that shortcut does not work.
 
 Di chuyển con trỏ vào Viewer để điều khiển và di chuyển ra ngoài để rời đi. Nếu một chương trình khác đã dùng một tổ hợp phím ở trên thì chương trình đó giữ tổ hợp phím, ExtendScreen ghi một cảnh báo và phím tắt đó không hoạt động.
+
+### Move a zoomed view on a laptop touchpad: tap `Space` - Di chuyển khi phóng to bằng touchpad laptop: gõ nhanh `Space`
+
+> New in v0.1.7. Mới ở v0.1.7.
+
+**Use this when holding `Space` + one-finger drag moves only once and then stops** (seen on a Windows 10 laptop). **Dùng khi giữ `Space` + kéo 1 ngón chỉ di chuyển được một lượt rồi dừng** (gặp trên laptop Windows 10).
+
+1. Zoom above 100 % and keep the tool on Interact (ON), pointer in the Viewer. - Phóng to trên 100 %, để công cụ ở Interact (ON), con trỏ nằm trong Viewer.
+2. Tap `Space` once, quickly (under 0.35 s), and release it. Do not move while pressing. - Gõ nhanh `Space` một lần (dưới 0,35 giây) rồi thả hẳn. Không di chuyển trong lúc nhấn.
+3. Drag with one finger as many times as you like; no key is held. - Kéo 1 ngón bao nhiêu lượt tuỳ ý; không phải giữ phím nào.
+4. Tap `Space` again to release the hand. It also ends by itself at 100 %, when a drawing tool is chosen, or when the pointer leaves the Viewer. - Gõ `Space` lần nữa để tắt. Chế độ này cũng tự tắt khi về 100 %, khi chọn công cụ vẽ, hoặc khi con trỏ rời Viewer.
+
+Why it works: no key is held while the finger moves, so the touchpad driver has nothing to block (inferred cause). Vì sao dùng được: không phím nào đang bị giữ khi kéo, nên driver touchpad không chặn (nguyên nhân suy đoán).
 
 ## Required Microsoft components / Thành phần Microsoft bắt buộc
 
@@ -212,6 +276,8 @@ Cần Windows App Runtime phiên bản 2.4 trở lên. Bản ExtendScreen trên 
    Nhấp **Browse Application ID** và chọn một ứng dụng, hoặc kéo shortcut của ứng dụng vào cửa sổ.
 4. Press **Play** on the tab of your Extend Display. Press **Stop** when you are done.
    Nhấn **Play** trên tab của Extend Display. Nhấn **Stop** khi bạn xong.
+5. To annotate, pick a drawing tool on the Viewer toolbar. To keep your notes, choose **Save full page** or **Save 1 page** before you press **Stop**.
+   Để ghi chú, chọn công cụ vẽ trên thanh công cụ của Viewer. Muốn giữ lại, chọn **Save full page** hoặc **Save 1 page** trước khi nhấn **Stop**.
 
 ## Requirements - Yêu cầu
 
