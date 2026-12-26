@@ -12,11 +12,10 @@
       <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200">
     </picture>
   </a>
+  <img src="assets/application/buymecoffee.png" alt="Buy me a coffee" width="200">
 </p>
 
 <p align="center">
-  <img src="assets/application/buymecoffee.png" alt="Buy me a coffee" width="200">
-  <br>
   <sub>If ExtendScreen helps you, scan a code to support it · Nếu ExtendScreen hữu ích với bạn, hãy quét mã để ủng hộ</sub>
 </p>
 <table align="center">
